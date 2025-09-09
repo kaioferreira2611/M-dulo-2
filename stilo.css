@@ -1,0 +1,62 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #000; /* fundo preto */
+  color: #fff; /* texto branco para aparecer */
+}
+
+
+/* Barra preta fixa no topo */
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: #000; /* preto */
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  z-index: 1000;
+}
+
+/* Logo alinhado à esquerda */
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+/* Menu alinhado à direita */
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+/* Links do menu */
+.menu li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.menu li a:hover {
+  color: #FFD700; /* dourado no hover */
+}
+
+/* Espaço para evitar conteúdo atrás da barra fixa */
+main {
+  padding-top: 60px; /* altura da barra */
+}
